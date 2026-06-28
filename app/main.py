@@ -1,6 +1,8 @@
-def main():
-    print("Hello from enterprise-rag!")
 
+
+def main():
+    
+    pass
 
 if __name__ == "__main__":
     main()
