@@ -8,7 +8,7 @@ class DocumentLoader:
 
     SUPPORTED_EXTENSIONS = {".pdf",".txt", ".docx"}
 
-    def __init__(self, data_dir:str = "data"):
+    def __init__(self, data_dir:str = "data/documents"):
         self.data_dir = data_dir
 
     def load_file(self, file_path:str) -> List[Document]:

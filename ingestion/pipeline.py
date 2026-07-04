@@ -8,7 +8,7 @@ from app.config import settings
 class IngestionPipeline:
     """Complete Ingestion Pipeline from: Load -> Split -> Embed _> Store"""
 
-    def __init__(self, data_dir:str = "data"):
+    def __init__(self, data_dir:str = "data/documents"):
         self.loader = DocumentLoader(data_dir=data_dir)
         self.splitter = DocumentSplitter()
         self.vectorstore = ChromaStore()
@@ -57,4 +57,3 @@ class IngestionPipeline:
         print("="*50)
 
         return stats
-
