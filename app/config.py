@@ -5,7 +5,7 @@ load_dotenv()
 
 class Settings:
     GROQ_API_KEY:str = os.getenv("GROQ_API_KEY","")
-    LLM_MODEL:str = os.getenv("LLM_MODEL","llama-3.3-70b-versatile")
+    LLM_MODEL:str = os.getenv("LLM_MODEL","qwen/qwen3-32b")
     EMBEDDING_MODEL:str = os.getenv("EMBEDDING_MODEL","")
     CHUNK_SIZE: int = int(os.getenv("CHUNK_SIZE", "1000"))
     CHUNK_OVERLAP: int = int(os.getenv("CHUNK_OVERLAP", "200"))
